@@ -79,4 +79,4 @@ Logging anedi oka pedda topic, kani ee basics tho meeru Tomcat lo 90% logging ta
 
 ---
 **Previous Topic:** [9. JNDI and JDBC DataSources 🗄️](./09_JNDI_and_JDBC_DataSources.md)
-**Next Topic (Pro Series):** [21. Pro Security: Critical Valves & Filters 🛡️](./21_Pro_Security_Critical_Valves_and_Filters.md)
+**Next Topic:** [11. Servlets, Filters, and the World of `web.xml`! 🏛️](./11_Servlets_Filters_and_ServletContext.md)
